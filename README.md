@@ -22,6 +22,7 @@ Prefer, in this order: excavation reports and museum catalogues, peer-reviewed w
 |---|---|
 | [Rosetta Stone](entries/rosetta-stone.md) | Supported |
 | [Diary of Merer](entries/diary-of-merer.md) | Supported (interpretation noted) |
+| [Who built the Giza pyramids](entries/pyramid-builders.md) | Supported (interpretation noted) |
 
 ## Corrections
 
