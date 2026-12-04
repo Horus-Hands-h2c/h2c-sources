@@ -1,6 +1,6 @@
 # Who built the Giza pyramids
 
-**Claim:** The Giza pyramids were built by organised crews of Egyptian workers who were housed, fed and buried near the site. The evidence does not support the popular picture of a mass of foreign slaves.
+**Claim:** The Giza pyramids were built by organised crews of Egyptian workers who were housed, fed and buried near the site. The evidence does not support the popular picture of pyramids built by a vast slave workforce.
 
 **Verdict:** Supported (excavated evidence), with parts that are still interpretation. See Notes.
 
