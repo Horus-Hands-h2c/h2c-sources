@@ -24,6 +24,7 @@ Prefer, in this order: excavation reports and museum catalogues, peer-reviewed w
 | [Diary of Merer](entries/diary-of-merer.md) | Supported (interpretation noted) |
 | [Who built the Giza pyramids](entries/pyramid-builders.md) | Supported (interpretation noted) |
 | [Kings from Kush ruled Egypt as the 25th Dynasty](entries/twenty-fifth-dynasty.md) | Supported |
+| [Narmer and Menes: one king or two?](entries/narmer-menes.md) | Disputed (the identification is unproven) |
 
 ## Corrections
 
