@@ -25,6 +25,7 @@ Prefer, in this order: excavation reports and museum catalogues, peer-reviewed w
 | [Who built the Giza pyramids](entries/pyramid-builders.md) | Supported (interpretation noted) |
 | [Kings from Kush ruled Egypt as the 25th Dynasty](entries/twenty-fifth-dynasty.md) | Supported |
 | [The Sphinx's missing nose](entries/sphinx-nose.md) | Unproven |
+| [The mummy's curse](entries/mummys-curse.md) | Unproven |
 
 ## Corrections
 
